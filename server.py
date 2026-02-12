@@ -12,7 +12,7 @@ BAUD_RATE = 9600
 INTERVAL = 10      # Seconds between database inserts
 
 # Database Connection
-RAILWAY_URL = "postgresql://postgres:zMUdeZixVuuoibISeRvqLzZwWxDyVlzs@maglev.proxy.rlwy.net:23110/railway"
+RAILWAY_URL = ""
 
 # Global storage (Thread-safe)
 latest_reading = {
