@@ -5,7 +5,7 @@ import datetime
 app = Flask(__name__)
 
 # --- CONFIGURATION ---
-RAILWAY_URL = "postgresql://postgres:zMUdeZixVuuoibISeRvqLzZwWxDyVlzs@maglev.proxy.rlwy.net:23110/railway"
+RAILWAY_URL = ""
 
 # --- DATABASE HELPER ---
 def get_db_connection():
